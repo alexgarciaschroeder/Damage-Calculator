@@ -1,6 +1,6 @@
 #typeChart[atk][def]
 #             NOR  FIR  WAT  ELE  GRA  ICE  FIG  POI  GRO  FLY  PSY  BUG  ROC  GHO  DRA  DAR  STE  FAI
-typeChart = [[  1,   1,   1,   1,   1,   1,   1,   1,   1,   1,   1,   1, 0.5,   0,   1,   1, 0.5,   1],  #NOR
+damageChart = [[  1,   1,   1,   1,   1,   1,   1,   1,   1,   1,   1,   1, 0.5,   0,   1,   1, 0.5,   1],  #NOR
              [  1, 0.5, 0.5,   1,   2,   2,   1,   1,   1,   1,   1,   2, 0.5,   1, 0.5,   1,   2,   1],  #FIR
              [  1,   1,   1,   1,   1,   1,   1,   1,   1,   1,   1,   1,   1,   1,   1,   1,   1,   1],  #WAT
              [  1,   1,   1,   1,   1,   1,   1,   1,   1,   1,   1,   1,   1,   1,   1,   1,   1,   1],  #ELE
@@ -49,6 +49,6 @@ flavorText = {
 attack = input("Enter attacking type: ").upper()
 defend = input("Enter defending type: ").upper()
 
-damageCalc = typeChart[type[attack]][type[defend]]
+damageCalc = damageChart[type[attack]][type[defend]]
 print(f"[DAMAGE CALC] {attack} --> {defend}: {damageCalc}")
 print(flavorText[damageCalc])
